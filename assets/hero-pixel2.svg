@@ -1,0 +1,114 @@
+<svg width="1200" height="460" viewBox="0 0 1200 460" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="DEdgamer1123 — pixel player card">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#080814"/>
+      <stop offset="0.6" stop-color="#111124"/>
+      <stop offset="1" stop-color="#0b0b18"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#1d1d38"/>
+    </pattern>
+    <clipPath id="win"><rect x="924" y="54" width="222" height="160"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="460" fill="url(#room)"/>
+  <rect width="1200" height="460" fill="url(#dots)"/>
+  <rect x="3" y="3" width="1194" height="454" fill="none" stroke="#3b3b62" stroke-width="6"/>
+  <g fill="#5b5b8c">
+    <rect x="0" y="0" width="18" height="18"/><rect x="1182" y="0" width="18" height="18"/>
+    <rect x="0" y="442" width="18" height="18"/><rect x="1182" y="442" width="18" height="18"/>
+  </g>
+
+  <g transform="translate(920 42)">
+    <rect x="0" y="0" width="230" height="184" fill="#070b24" stroke="#ffd166" stroke-width="6"/>
+    <rect x="6" y="6" width="218" height="172" fill="#0a1030"/>
+    <g clip-path="url(#win)" transform="translate(-920 -42)">
+      <g fill="#f5e6a8">
+        <rect x="1064" y="74" width="34" height="34"/>
+        <rect x="1070" y="68" width="22" height="46"/>
+        <rect x="1058" y="80" width="46" height="22"/>
+      </g>
+      <g fill="#ffffff">
+        <rect x="950" y="72" width="3" height="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></rect>
+        <rect x="990" y="96" width="3" height="3"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.6s" repeatCount="indefinite"/></rect>
+        <rect x="1030" y="66" width="3" height="3"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></rect>
+        <rect x="1110" y="110" width="3" height="3"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="4s" repeatCount="indefinite"/></rect>
+        <rect x="1150" y="80" width="3" height="3"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.2s" repeatCount="indefinite"/></rect>
+      </g>
+      <g fill="#242450">
+        <rect x="924" y="170" width="222" height="50"/>
+        <rect x="944" y="150" width="40" height="22"/>
+        <rect x="992" y="136" width="56" height="36"/>
+        <rect x="1080" y="146" width="50" height="26"/>
+      </g>
+      <g fill="#2b2b5e">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="-60 0;240 0" dur="16s" repeatCount="indefinite"/>
+          <rect x="930" y="92" width="26" height="8"/>
+          <rect x="936" y="86" width="18" height="6"/>
+          <rect x="944" y="82" width="10" height="4"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="240 0;-80 0" dur="22s" repeatCount="indefinite"/>
+          <rect x="1010" y="120" width="30" height="8"/>
+          <rect x="1016" y="114" width="20" height="6"/>
+          <rect x="1026" y="110" width="10" height="4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g font-family="Consolas, Menlo, monospace">
+    <text x="48" y="80" fill="#8b8bb0" font-size="13" font-weight="700" letter-spacing="4">PLAYER 1</text>
+    <rect x="48" y="92" width="170" height="170" fill="#12122a" stroke="#ffd166" stroke-width="6"/>
+    <rect x="54" y="98" width="158" height="158" fill="#0a0a18"/>
+    <image x="58" y="102" width="150" height="150" preserveAspectRatio="xMidYMid slice" style="image-rendering:pixelated" href="data:image/jpeg;base64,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"/>
+    <rect x="48" y="262" width="170" height="6" fill="#ffd166"/>
+    <text x="48" y="292" fill="#ffd166" font-size="12" font-weight="700" letter-spacing="2">LV. 07</text>
+    <text x="122" y="292" fill="#8b8bb0" font-size="12" letter-spacing="1">CODER</text>
+
+    <text x="254" y="130" fill="#5a5a86" font-size="58" font-weight="700">DEdgamer1123</text>
+    <text x="250" y="126" fill="#f4f4ff" font-size="58" font-weight="700">DEdgamer1123</text>
+
+    <text x="252" y="168" fill="#22d3ee" font-size="14" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING STUDENT</text>
+    <text x="252" y="196" fill="#8b8bb0" font-size="13" letter-spacing="2">REACT · ELECTRON · TYPESCRIPT · PYTHON</text>
+
+    <g transform="translate(252 214)">
+      <rect x="0" y="0" width="250" height="30" fill="#0d0d1a" stroke="#22c55e" stroke-width="3"/>
+      <rect x="8" y="8" width="8" height="8" fill="#22c55e">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="24" y="21" fill="#22c55e" font-size="13" font-weight="700" letter-spacing="1">OPEN TO REMOTE WORK</text>
+    </g>
+
+    <g transform="translate(252 258)">
+      <rect x="0" y="0" width="120" height="24" fill="#2a1a00" stroke="#ffd166" stroke-width="2"/>
+      <text x="8" y="17" fill="#ffd166" font-size="12" font-weight="700" letter-spacing="1">LEVEL UP!</text>
+      <animateTransform attributeName="transform" type="translate" values="252 258;252 252;252 258" dur="2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g transform="translate(700 250)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1 1;0.15 1;1 1" dur="2.6s" repeatCount="indefinite"/>
+      <rect x="-11" y="-11" width="22" height="22" fill="#ffd166"/>
+      <rect x="-5" y="-5" width="10" height="10" fill="#b8860b"/>
+    </g>
+    <g transform="translate(56 26)">
+      <animateTransform attributeName="transform" type="translate" values="56 26;56 14;56 26" dur="2s" repeatCount="indefinite"/>
+      <rect x="-8" y="-8" width="16" height="16" fill="#ffd166"/>
+      <rect x="-3" y="-3" width="6" height="6" fill="#b8860b"/>
+    </g>
+  </g>
+
+  <g transform="translate(48 330)">
+    <rect x="0" y="0" width="1104" height="100" fill="#0d0d1a" stroke="#e8e8f5" stroke-width="4"/>
+    <rect x="8" y="8" width="1088" height="84" fill="#121222" stroke="#3b3b62" stroke-width="2"/>
+    <text x="24" y="36" fill="#f4f4ff" font-size="17" font-family="Consolas, Menlo, monospace">▶ Hello! I build tools that solve real problems.</text>
+    <text x="24" y="62" fill="#8b8bb0" font-size="14" font-family="Consolas, Menlo, monospace">  Desktop apps · Web apps · Python automation · Colombia</text>
+    <text x="24" y="84" fill="#ffd166" font-size="12" font-family="Consolas, Menlo, monospace">  HIGH SCORE: 8 public repos · 75 contributions</text>
+    <text x="1050" y="80" fill="#22d3ee" font-size="16" font-family="Consolas, Menlo, monospace">▼
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
