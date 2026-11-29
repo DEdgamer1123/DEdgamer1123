@@ -6,18 +6,18 @@
 
 📍 Colombia · 🟢 Open to remote internships
 
-[![Email](https://img.shields.io/badge/Email-edgarandresfigueroahernandez%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edgarandresfigueroahernandez@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edgarandresfigueroahernandez@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-DEdgamer1123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DEdgamer1123)
 
 </div>
 
 ---
 
-## 🇬🇧 About me
+## About me
 
 I'm a software engineering student at **UDES (Colombia)**. I like building tools that solve real problems: **desktop apps with Electron**, **web apps with React + TypeScript**, and **Python scripts for automation**. I'm currently looking for a **remote internship** where I can learn from a senior team and ship real features.
 
-## 🇪🇸 Sobre mí
+## Sobre mí
 
 Estudiante de Ingeniería de Software en la **UDES (Colombia)**. Me gusta construir herramientas que resuelvan problemas reales: **apps de escritorio con Electron**, **aplicaciones web con React + TypeScript** y **scripts en Python para automatizar tareas**. Busco una **pasantía remota** para aprender de un equipo senior y aportar desde el primer día.
 
@@ -30,8 +30,8 @@ Estudiante de Ingeniería de Software en la **UDES (Colombia)**. Me gusta constr
 | **[Vidora](https://github.com/DEdgamer1123/Vidora)** | Batch video downloader driven by Excel/CSV files, packaged for Windows | Electron · JavaScript |
 | **[Subify](https://github.com/DEdgamer1123/Subify)** | Audio → transcription → AI correction → SRT subtitles | Electron · Python · ffmpeg · OpenRouter |
 | **[MatrixViz](https://github.com/DEdgamer1123/MatrixViz)** | 3D/2D matrix visualizer with algebra operations | React · TypeScript · Three.js · Math.js |
-| **[Guion-Converter](https://github.com/DEdgamer1123/Guion-Converter)** | Converts SRT subtitles into a formatted Excel script | Electron · JavaScript |
 | **[Prototipo-Cafeteria-UDES](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES)** | University cafeteria ordering prototype with admin panel | JavaScript · Supabase |
+| **[Guion-Converter](https://github.com/DEdgamer1123/Guion-Converter)** | Converts SRT subtitles into a formatted Excel script | Electron · JavaScript |
 | **[IFN-Colombia](https://github.com/DEdgamer1123/IFN-Colombia)** | Forest inventory management system with dashboards and CSV export | JavaScript · Supabase · Vercel |
 
 ---
