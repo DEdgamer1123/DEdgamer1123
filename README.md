@@ -52,6 +52,16 @@ $ _
 
 ---
 
+## `> ./snake.sh`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/DEdgamer1123/DEdgamer1123/output/snake.svg" alt="Contribution snake" width="100%" />
+
+</div>
+
+---
+
 ## `> contact --now`
 
 <div align="center">
