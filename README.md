@@ -55,10 +55,6 @@ const edgar = {
 
 <img src="https://streak-stats.demolab.com?user=DEdgamer1123&theme=tokyonight&hide_border=true" alt="Streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=DEdgamer1123&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DEdgamer1123&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-
 </div>
 
 ---
