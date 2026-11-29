@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-pixel.svg" width="100%" alt="DEdgamer1123 — pixel developer" />
+<img src="assets/hero-pixel2.svg" width="100%" alt="DEdgamer1123 — pixel developer" />
 
 <br/>
 
