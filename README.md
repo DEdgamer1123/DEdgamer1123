@@ -1,35 +1,46 @@
 <div align="center">
 
-<img src="assets/hero-neon.svg" width="100%" alt="DEdgamer1123 — software engineering student" />
+<img src="assets/hero-pixel.svg" width="100%" alt="DEdgamer1123 — pixel developer" />
 
 <br/>
 
 <a href="https://github.com/DEdgamer1123">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=FF5FA2&center=true&vCenter=true&width=820&lines=I+build+desktop+apps+with+Electron;I+ship+web+apps+with+React+%2B+TypeScript;I+automate+things+with+Python;DEdgamer1123+%3E+open+to+remote+internships" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=PLAYER+1+READY;DESKTOP+APPS+WITH+ELECTRON;WEB+APPS+WITH+REACT;AUTOMATION+WITH+PYTHON;OPEN+TO+REMOTE+INTERNSHIPS" alt="PLAYER 1 READY" />
 </a>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,electron,java,html,css,supabase,git,github&theme=dark" alt="Stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,electron,java,html,css,supabase,git,github&theme=dark" alt="Inventory" />
 
 </div>
 
 ---
 
-### `> system.boot()`
+## 🕹️ PLAYER STATS
 
-```bash
-$ ssh DEdgamer1123@github
-[ OK ] profile loaded
-[ OK ] stack: react · electron · typescript · python
-[ OK ] location: colombia
-[ OK ] status: open to remote internships
-$ _
-```
+| | |
+| :--- | :--- |
+| **CLASS** | Software Engineering Student |
+| **GUILD** | UDES · Colombia |
+| **MAIN WEAPON** | TypeScript + React |
+| **SIDE QUEST** | Electron desktop apps |
+| **STATUS** | 🟢 Open to remote internships |
 
 ---
 
-## `> ls ./projects`
+## 📜 QUEST LOG
+
+- [x] Ship **Vidora** v1.1 (batch video downloader)
+- [x] Build **Subify** (audio → SRT with AI)
+- [x] Publish 8 public repos
+- [x] Get 1 star on every project
+- [ ] Land a remote internship
+- [ ] Ship a public API
+- [ ] Contribute to open source
+
+---
+
+## 🗺️ LEVEL SELECT
 
 | | |
 | :---: | :---: |
@@ -39,7 +50,7 @@ $ _
 
 ---
 
-## `> cat stats.txt`
+## 🏆 ACHIEVEMENTS
 
 <div align="center">
 
@@ -52,7 +63,7 @@ $ _
 
 ---
 
-## `> ./snake.sh`
+## 🐍 BOSS FIGHT
 
 <div align="center">
 
@@ -62,7 +73,7 @@ $ _
 
 ---
 
-## `> contact --now`
+## 💾 SAVE FILE
 
 <div align="center">
 
@@ -75,10 +86,10 @@ $ _
 
 <br/><br/>
 
-<i>Build first, explain later.</i>
+<i>Press START to continue.</i>
 
 <br/>
 
-<a href="README-option-1.md"><sub>prefer the minimal version? → option 1</sub></a>
+<a href="README-option-1.md"><sub>prefer a cleaner look? → option 1</sub></a>
 
 </div>
