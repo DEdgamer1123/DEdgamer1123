@@ -13,7 +13,7 @@
 
 ## Who are you? Pick a path
 
-<details>
+<details open>
 <summary><b>🧑‍💼 I'm hiring for an internship</b> — the 30-second pitch</summary>
 
 Software engineering student at **UDES**, finishing my degree. I've shipped **eight public projects**, from an Electron video downloader to a React + Three.js matrix visualizer. I learn fast, document what I build, and finish what I start.
@@ -85,27 +85,11 @@ flowchart LR
   EL --> SB
 ```
 
-```mermaid
-gantt
-  title 2023 → 2026
-  dateFormat YYYY-MM
-  axisFormat %Y
-  section Learning
-  Java and fundamentals   :2023-08, 2024-06
-  Web: HTML CSS JS        :2024-02, 2024-12
-  React and TypeScript    :2024-09, 2025-08
-  section Shipping
-  IFN-Colombia            :2025-02, 2025-06
-  MatrixViz               :2025-06, 2025-09
-  Vidora and Subify       :2026-01, 2026-06
-  This profile            :2026-11, 2026-12
-```
-
 ---
 
 ## Case files
 
-<details>
+<details open>
 <summary><b>Vidora</b> — batch video downloader · <code>Electron · JavaScript</code></summary>
 
 **Problem:** downloading a list of videos one by one is mind-numbing.
@@ -200,14 +184,7 @@ gantt
 ## Live dashboard
 
 <!-- DASHBOARD:START -->
-| | |
-| --- | --- |
-| **Public repos** | 10 |
-| **Stars** | 7 |
-| **Last commit** | [`48af68f`](https://github.com/DEdgamer1123/DEdgamer1123/commit/48af68fac5cd1652144f3c8d84e4db9ffffbd10e) Add live dashboard workflow |
-| **Repo** | [DEdgamer1123](https://github.com/DEdgamer1123/DEdgamer1123) |
-| **Updated** | 2026-11-30 00:54 UTC |
-
+_Updated automatically by a GitHub Action._
 <!-- DASHBOARD:END -->
 
 ---
