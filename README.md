@@ -188,9 +188,9 @@ flowchart LR
 | --- | --- |
 | **Public repos** | 10 |
 | **Stars** | 7 |
-| **Last commit** | [`0f69ccf`](https://github.com/DEdgamer1123/DEdgamer1123/commit/0f69ccf29a3007acc59ff395ff3c37cabbf1977e) Open first role and case file; drop unsupported chart |
-| **Repo** | [DEdgamer1123](https://github.com/DEdgamer1123/DEdgamer1123) |
-| **Updated** | 2026-11-30 00:57 UTC |
+| **Last commit** | [`fdd4394`](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES/commit/fdd439472bb0b7cd16af50543ef57b9be528fe4b) feat(chat): agrega asistente virtual independiente con estilos de la cafeteria |
+| **Repo** | [Prototipo-Cafeteria-UDES](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES) |
+| **Updated** | 2026-11-30 00:59 UTC |
 
 <!-- DASHBOARD:END -->
 
