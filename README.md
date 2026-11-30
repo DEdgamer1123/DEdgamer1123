@@ -17,7 +17,7 @@
 ## `$ whoami`
 
 ```ts
-const edgar = {
+const DEdgamer1123 = {
   role: "Software Engineering Student @ UDES",
   location: "Colombia",
   stack: ["TypeScript", "React", "Electron", "Python"],
@@ -35,14 +35,14 @@ const edgar = {
 
 ## Featured projects
 
-| | Project | What it does | Stack |
-| :---: | --- | --- | --- |
-| 🎬 | **[Vidora](https://github.com/DEdgamer1123/Vidora)** | Batch video downloader driven by Excel/CSV files, packaged for Windows | Electron · JavaScript |
-| 🗣️ | **[Subify](https://github.com/DEdgamer1123/Subify)** | Audio → transcription → AI correction → SRT subtitles | Electron · Python · ffmpeg · OpenRouter |
-| 🧊 | **[MatrixViz](https://github.com/DEdgamer1123/MatrixViz)** | 3D/2D matrix visualizer with algebra operations | React · TypeScript · Three.js · Math.js |
-| ☕ | **[Prototipo-Cafeteria-UDES](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES)** | University cafeteria ordering prototype with admin panel | JavaScript · Supabase |
-| 📄 | **[Guion-Converter](https://github.com/DEdgamer1123/Guion-Converter)** | Converts SRT subtitles into a formatted Excel script | Electron · JavaScript |
-| 🌳 | **[IFN-Colombia](https://github.com/DEdgamer1123/IFN-Colombia)** | Forest inventory management system with dashboards and CSV export | JavaScript · Supabase · Vercel |
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Vidora](https://github.com/DEdgamer1123/Vidora)** | Batch video downloader driven by Excel/CSV files, packaged for Windows | Electron · JavaScript |
+| **[Subify](https://github.com/DEdgamer1123/Subify)** | Audio → transcription → AI correction → SRT subtitles | Electron · Python · ffmpeg · OpenRouter |
+| **[MatrixViz](https://github.com/DEdgamer1123/MatrixViz)** | 3D/2D matrix visualizer with algebra operations | React · TypeScript · Three.js · Math.js |
+| **[Prototipo-Cafeteria-UDES](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES)** | University cafeteria ordering prototype with admin panel | JavaScript · Supabase |
+| **[Guion-Converter](https://github.com/DEdgamer1123/Guion-Converter)** | Converts SRT subtitles into a formatted Excel script | Electron · JavaScript |
+| **[IFN-Colombia](https://github.com/DEdgamer1123/IFN-Colombia)** | Forest inventory management system with dashboards and CSV export | JavaScript · Supabase · Vercel |
 
 ---
 
