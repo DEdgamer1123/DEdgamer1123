@@ -1,202 +1,63 @@
 <div align="center">
 
-# Edgar Andrés Figueroa Hernández
+<img src="assets/banner.svg" width="100%" alt="Edgar Andrés Figueroa Hernández — Software Engineering Student" />
 
-**Software engineering student · Colombia**
-`Electron · React · TypeScript · Python`
+<a href="https://github.com/DEdgamer1123">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=Desktop+apps+with+Electron;React+%2B+TypeScript+web+apps;Python+automation+scripts;Open+to+remote+internships" alt="What I build" />
+</a>
 
-🟢 Open to remote internships
+<br/>
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,electron,java,html,css,supabase,git,github&theme=dark" alt="Stack" />
 
 </div>
 
 ---
 
-## Who are you? Pick a path
+## `$ whoami`
 
-<details open>
-<summary><b>🧑‍💼 I'm hiring for an internship</b> — the 30-second pitch</summary>
-
-Software engineering student at **UDES**, finishing my degree. I've shipped **eight public projects**, from an Electron video downloader to a React + Three.js matrix visualizer. I learn fast, document what I build, and finish what I start.
-
-- **Availability:** 30–40 h/week, fully remote, COT (UTC−5)
-- **Strongest:** TypeScript + React, Electron, Python automation
-- **Looking for:** a remote internship where I can own small features and grow
-
-→ [Case files](#case-files) · [Contact](#contact)
-
-</details>
-
-<details>
-<summary><b>💼 I need something built</b> — what I can ship for you</summary>
-
-Small, well-scoped tools: desktop apps, internal dashboards, scripts that remove repetitive work, and web pages that load fast.
-
-- **Typical build:** 1–3 weeks
-- **Stack:** React + TypeScript, Electron, Python, Supabase
-- **How I work:** small milestones, a demo every few days, code and docs in your repo
-
-→ [See the work](#case-files) · [Email me](mailto:edgarandresfigueroahernandez@gmail.com)
-
-</details>
-
-<details>
-<summary><b>🧭 I'm just curious</b> — the short story</summary>
-
-I started with Java exercises, moved to web apps, then to desktop tools. I like building things that fix a real annoyance: a video downloader for a playlist, a subtitle fixer, a cafeteria queue.
-
-Outside code: coffee, football, and too many side projects.
-
-→ [The stack](#stack-map) · [The projects](#case-files)
-
-</details>
-
----
-
-## Stack map
-
-```mermaid
-flowchart LR
-  subgraph ship["What I ship"]
-    V["Vidora · Electron"]
-    S["Subify · Electron + Python"]
-    M["MatrixViz · React + Three.js"]
-    C["Cafetería UDES · JavaScript"]
-  end
-  subgraph build["How I build"]
-    TS["TypeScript / React"]
-    PY["Python"]
-    EL["Electron"]
-  end
-  subgraph connect["What I connect"]
-    SB[("Supabase")]
-    AI["OpenRouter / LLMs"]
-    FF["ffmpeg"]
-    VC["Vercel"]
-  end
-  V --> EL
-  S --> EL
-  S --> PY
-  M --> TS
-  C --> TS
-  PY --> FF
-  PY --> AI
-  TS --> SB
-  TS --> VC
-  EL --> SB
+```ts
+const edgar = {
+  role: "Software Engineering Student @ UDES",
+  location: "Colombia",
+  stack: ["TypeScript", "React", "Electron", "Python"],
+  currently: "building tools that save people time",
+  openTo: "remote internships",
+  funFact: "I shipped a video downloader before I shipped a portfolio",
+};
 ```
 
----
-
-## Case files
-
-<details open>
-<summary><b>Vidora</b> — batch video downloader · <code>Electron · JavaScript</code></summary>
-
-**Problem:** downloading a list of videos one by one is mind-numbing.
-
-**What I built:** a Windows app that reads an Excel or CSV list, downloads in batch, and reports what failed.
-
-**Interesting part:** a queue that retries without freezing the UI, and a portable build that needs no installs.
-
-**Status:** v1.1 shipped with installer and portable versions.
-
-[Repository →](https://github.com/DEdgamer1123/Vidora)
-
-</details>
-
-<details>
-<summary><b>Subify</b> — audio to subtitles · <code>Electron · Python · ffmpeg</code></summary>
-
-**Problem:** transcribing and fixing subtitles by hand takes hours.
-
-**What I built:** a desktop pipeline that transcribes audio, corrects it with an LLM, and exports clean SRT files.
-
-**Interesting part:** gluing Python and Electron together, and handling API keys safely on the client.
-
-**Status:** v1.0 released, installer + portable.
-
-[Repository →](https://github.com/DEdgamer1123/Subify)
-
-</details>
-
-<details>
-<summary><b>MatrixViz</b> — see matrix algebra · <code>React · TypeScript · Three.js</code></summary>
-
-**Problem:** matrix operations are abstract until you can look at them.
-
-**What I built:** an editor for matrices up to 10×10 with sum, product, transpose, determinant and inverse, rendered in 3D and as a heatmap.
-
-**Interesting part:** keeping the 3D scene fast while the matrix changes on every keystroke.
-
-**Status:** live demo, five color schemes.
-
-[Repository →](https://github.com/DEdgamer1123/MatrixViz)
-
-</details>
-
-<details>
-<summary><b>Prototipo-Cafetería-UDES</b> — order food without the queue · <code>JavaScript · Supabase</code></summary>
-
-**Problem:** the university cafeteria queue eats the whole break.
-
-**What I built:** a web app to pick a cafeteria, build an order, schedule a pickup time and get notified when it is ready — plus an admin panel for the queue, menu and stock.
-
-**Interesting part:** real-time order state shared across devices.
-
-**Status:** functional prototype.
-
-[Repository →](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES)
-
-</details>
-
-<details>
-<summary><b>Guion-Converter</b> — SRT to Excel script · <code>Electron · JavaScript</code></summary>
-
-**Problem:** turning subtitles into a production script was manual copy-paste.
-
-**What I built:** a desktop app that sorts SRT files by chapter and exports a formatted workbook with CV and GUION sheets.
-
-**Interesting part:** parsing messy subtitle files and keeping chapter order right.
-
-**Status:** v1.1, installer + portable.
-
-[Repository →](https://github.com/DEdgamer1123/Guion-Converter)
-
-</details>
-
-<details>
-<summary><b>IFN-Colombia</b> — forest inventory system · <code>JavaScript · Supabase · Vercel</code></summary>
-
-**Problem:** the national forest inventory data lived in spreadsheets and manual forms.
-
-**What I built:** a web system for clusters, brigades, samples and DBH counts, with filters, dashboards and CSV export.
-
-**Interesting part:** modeling real field data and keeping queries fast with filters.
-
-**Status:** academic project, deployed.
-
-[Repository →](https://github.com/DEdgamer1123/IFN-Colombia)
-
-</details>
+> **EN** — I learn by building. Every project below started as a real annoyance and ended as a working app.
+>
+> **ES** — Aprendo construyendo. Cada proyecto de abajo empezó como una molestia real y terminó como una app funcionando.
 
 ---
 
-## Live dashboard
+## Featured projects
 
-<!-- DASHBOARD:START -->
-| | |
-| --- | --- |
-| **Public repos** | 10 |
-| **Stars** | 7 |
-| **Last commit** | [`fdd4394`](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES/commit/fdd439472bb0b7cd16af50543ef57b9be528fe4b) feat(chat): agrega asistente virtual independiente con estilos de la cafeteria |
-| **Repo** | [Prototipo-Cafeteria-UDES](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES) |
-| **Updated** | 2026-11-30 00:59 UTC |
-
-<!-- DASHBOARD:END -->
+| | Project | What it does | Stack |
+| :---: | --- | --- | --- |
+| 🎬 | **[Vidora](https://github.com/DEdgamer1123/Vidora)** | Batch video downloader driven by Excel/CSV files, packaged for Windows | Electron · JavaScript |
+| 🗣️ | **[Subify](https://github.com/DEdgamer1123/Subify)** | Audio → transcription → AI correction → SRT subtitles | Electron · Python · ffmpeg · OpenRouter |
+| 🧊 | **[MatrixViz](https://github.com/DEdgamer1123/MatrixViz)** | 3D/2D matrix visualizer with algebra operations | React · TypeScript · Three.js · Math.js |
+| ☕ | **[Prototipo-Cafeteria-UDES](https://github.com/DEdgamer1123/Prototipo-Cafeteria-UDES)** | University cafeteria ordering prototype with admin panel | JavaScript · Supabase |
+| 📄 | **[Guion-Converter](https://github.com/DEdgamer1123/Guion-Converter)** | Converts SRT subtitles into a formatted Excel script | Electron · JavaScript |
+| 🌳 | **[IFN-Colombia](https://github.com/DEdgamer1123/IFN-Colombia)** | Forest inventory management system with dashboards and CSV export | JavaScript · Supabase · Vercel |
 
 ---
 
-## Contact
+## GitHub in numbers
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=DEdgamer1123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEdgamer1123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=DEdgamer1123&theme=tokyonight&hide_border=true" alt="Streak" />
+
+</div>
+
+---
 
 <div align="center">
 
