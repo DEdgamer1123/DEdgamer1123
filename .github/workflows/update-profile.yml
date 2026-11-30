@@ -30,7 +30,8 @@ jobs:
             });
             const own = repos.filter(r => !r.fork);
             const stars = own.reduce((a, r) => a + r.stargazers_count, 0);
-            const latest = own[0];
+            const projects = own.filter(r => r.name !== user && r.name !== user + '.github.io');
+            const latest = projects[0] || own[0];
             let line = '—';
             let repoName = '—';
             if (latest) {
