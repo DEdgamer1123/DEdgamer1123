@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="assets/ide-card.png" width="100%" alt="Edgar Andrés Figueroa Hernández — IDE-style profile card with ASCII portrait" />
+## ▶ [Open the interactive portfolio](https://DEdgamer1123.github.io)
+
+`DEdgamer1123@dev:~$ open portfolio`
+
+<sub>Clickable file tree, tabs, terminal and metrics. Plain HTML, CSS and JavaScript.</sub>
 
 </div>
+
+---
 
 ### `about.md`
 
